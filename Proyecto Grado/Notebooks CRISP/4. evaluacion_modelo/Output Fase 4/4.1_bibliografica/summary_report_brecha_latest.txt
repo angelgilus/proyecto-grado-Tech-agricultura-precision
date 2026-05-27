@@ -1,0 +1,54 @@
+============================================================
+REPORTE 4.1b — VALIDACIÓN BIBLIOGRÁFICA CONTRA ESTUDIOS
+============================================================
+
+Fecha de ejecución: 2026-03-26 01:08:43
+
+Ruta real de papers:
+/content/drive/My Drive/Proyecto Grado/POI Investigaciones/Publicaciones Investigacion 
+
+Ruta local de procesamiento:
+/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/papers_in
+
+Cantidad de PDFs copiados:
+2
+
+Cantidad de métricas publicadas extraídas:
+1
+
+Cantidad total de comparaciones:
+12
+
+Resumen:
+Se compararon las métricas obtenidas por el sistema con métricas publicadas
+en estudios científicos encontrados en la carpeta oficial del proyecto.
+
+La lógica de brecha aplicada fue:
+- Métricas donde mayor es mejor: R2, Spearman
+  brecha = ((nuestro - paper) / paper) * 100
+- Métricas donde menor es mejor: RMSE, MAE
+  brecha = ((paper - nuestro) / paper) * 100
+
+Interpretación:
+- Brecha positiva: nuestro sistema mejora frente al paper
+- Brecha negativa: nuestro sistema queda por debajo del paper
+
+
+Mejor brecha observada:
+ - Región: China
+ - Métrica: R2
+ - Brecha (%): -817.73
+
+Peor brecha observada:
+ - Región: China
+ - Métrica: R2
+ - Brecha (%): -817.73
+
+Archivos generados:
+- metricas_publicadas_estudios_latest.csv
+- comparacion_estudios_latest.csv
+- brecha_metricas_latest.csv
+- brecha_barplot_latest.png
+- brecha_heatmap_latest.png
+- summary_report_brecha_latest.txt
+- run_manifest_4_1b_latest.json

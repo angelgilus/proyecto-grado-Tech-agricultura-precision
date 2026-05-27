@@ -1,0 +1,31 @@
+{
+  "block": "4.1g_auditoria_semantica_direccion_variables",
+  "timestamp": "2026-03-26T01:19:57.427415",
+  "inputs": {
+    "comparacion_China_corregida": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_corregida_latest.csv",
+    "comparacion_Sumapaz_corregida": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_corregida_latest.csv",
+    "metrics_resume_corregido": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_corregido_latest.csv"
+  },
+  "outputs": {
+    "auditoria_semantica_metricas_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_semantica_metricas_latest.csv",
+    "auditoria_semantica_best_transform_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_semantica_best_transform_latest.csv",
+    "summary_report_4_1g_latest.txt": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/summary_report_4_1g_latest.txt",
+    "run_manifest_4_1g_latest.json": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/run_manifest_4_1g_latest.json"
+  },
+  "counts": {
+    "n_rows_semantic": 32,
+    "n_rows_best": 4,
+    "n_plots": 4
+  },
+  "plots": [
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_semantic_compare_China_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_semantic_compare_China_humedad_ndmi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_semantic_compare_Sumapaz_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_semantic_compare_Sumapaz_humedad_ndmi_latest.png"
+  ],
+  "notes": [
+    "Este bloque prueba varias transformaciones de la referencia.",
+    "La mejor transformación se elige por Pearson, luego Spearman, luego R2.",
+    "No se debe usar automáticamente una transformación solo porque mejora; debe tener sentido físico."
+  ]
+}

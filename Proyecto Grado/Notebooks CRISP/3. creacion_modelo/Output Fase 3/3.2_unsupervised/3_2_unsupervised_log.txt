@@ -1,0 +1,56 @@
+=== 3.2 UNSUPERVISED – Inicio ===
+Timestamp: 2025-10-15T23:55:24
+RUN_ID: latest
+✅ Dataset cargado | filas válidas: 374 | columnas: ['mean_ndvi', 'mean_ndmi', 'signal_salud', 'signal_agua']
+💾 Guardados: scaler_latest.pkl, umap_latest.pkl, umap_embeddings_latest.csv
+🏆 Mejor k por silhouette: k=3 (score=0.4104)
+📄 Clusters -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/clusters_latest.csv
+📄 Cluster summary -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/cluster_summary_latest.csv
+🖼️ UMAP clusters (named) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_clusters_named_latest.png
+[Diag] Corr(signal_salud, signal_agua) (antes): 0.781
+[Diag] Corr(Nutrición_resid, NDMI est.) (esperamos baja): 0.000
+🖼️ UMAP — Salud (Baja/Media/Alta) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_salud_levels_latest.png
+🖼️ UMAP — Estrés Hídrico (Alto/Medio/Bajo) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_estres_levels_latest.png
+🖼️ UMAP — Nutrición (Baja/Media/Alta) [desacoplada de humedad] -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_nutricion_levels_resid_latest.png
+📄 levels_counts -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/levels_counts_latest.csv
+
+Conteos por nivel:
+ Salud_Baja  Salud_Media  Salud_Alta  Estrés_Alto  Estrés_Medio  Estrés_Bajo  NutriResid_Baja  NutriResid_Media  NutriResid_Alta
+        124          123         127          124           123          127              124               123              127
+📄 clusters_with_levels -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/clusters_with_levels_latest.csv
+
+Conteo por cluster_name:
+cluster_name
+Nutrición Alta / Estrés Hídrico Bajo      101
+Nutrición Baja / Estrés Hídrico Alto      116
+Nutrición Media / Estrés Hídrico Medio    157
+Name: count, dtype: int64
+=== 3.2 UNSUPERVISED – Fin ===
+=== 3.2 UNSUPERVISED – Inicio ===
+Timestamp: 2025-10-16T00:06:51
+RUN_ID: latest
+✅ Dataset cargado | filas válidas: 374 | columnas: ['mean_ndvi', 'mean_ndmi', 'signal_salud', 'signal_agua']
+💾 Guardados: scaler_latest.pkl, umap_latest.pkl, umap_embeddings_latest.csv
+🏆 Mejor k por silhouette: k=3 (score=0.4104)
+📄 Clusters -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/clusters_latest.csv
+📄 Cluster summary -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/cluster_summary_latest.csv
+🖼️ UMAP clusters (named) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_clusters_named_latest.png
+[Diag] Corr(signal_salud, signal_agua) (antes): 0.781
+[Diag] Corr(Nutrición_resid, NDMI est.) (esperamos baja): 0.000
+🖼️ UMAP — Salud (Baja/Media/Alta) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_salud_levels_latest.png
+🖼️ UMAP — Estrés Hídrico (Alto/Medio/Bajo) -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_estres_levels_latest.png
+🖼️ UMAP — Nutrición (Baja/Media/Alta) [desacoplada de humedad] -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/umap_nutricion_levels_resid_latest.png
+📄 levels_counts -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/levels_counts_latest.csv
+
+Conteos por nivel:
+ Salud_Baja  Salud_Media  Salud_Alta  Estrés_Alto  Estrés_Medio  Estrés_Bajo  NutriResid_Baja  NutriResid_Media  NutriResid_Alta
+        124          123         127          124           123          127              124               123              127
+📄 clusters_with_levels -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.2_unsupervised/clusters_with_levels_latest.csv
+
+Conteo por cluster_name:
+cluster_name
+Nutrición Alta / Estrés Hídrico Bajo      101
+Nutrición Baja / Estrés Hídrico Alto      116
+Nutrición Media / Estrés Hídrico Medio    157
+Name: count, dtype: int64
+=== 3.2 UNSUPERVISED – Fin ===

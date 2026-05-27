@@ -1,0 +1,6 @@
+,mean_ndvi,mean_ndvi,mean_ndvi,mean_ndmi,mean_ndmi,mean_ndmi,signal_salud,signal_salud,signal_salud,signal_agua,signal_agua,signal_agua
+,count,mean,std,count,mean,std,count,mean,std,count,mean,std
+cluster_name,,,,,,,,,,,,
+Nutrición Alta / Estrés Hídrico Bajo,101,0.5572,0.0633,101,0.1327,0.046,101,0.8175,0.0919,101,0.1754,0.1884
+Nutrición Baja / Estrés Hídrico Alto,116,0.2545,0.0895,116,-0.0312,0.0489,116,0.2233,0.1214,116,-0.5235,0.1715
+Nutrición Media / Estrés Hídrico Medio,157,0.4229,0.0524,157,0.0424,0.031,157,0.5552,0.126,157,-0.2232,0.1355

@@ -1,0 +1,37 @@
+{
+  "block": "4.1f_auditoria_alineacion_temporal_y_signal",
+  "timestamp": "2026-03-26T01:15:59.399604",
+  "inputs": {
+    "comparacion_China_corregida": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_corregida_latest.csv",
+    "comparacion_Sumapaz_corregida": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_corregida_latest.csv",
+    "metrics_resume_corregido": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_corregido_latest.csv"
+  },
+  "outputs": {
+    "auditoria_temporal_China_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_temporal_China_latest.csv",
+    "auditoria_temporal_Sumapaz_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_temporal_Sumapaz_latest.csv",
+    "auditoria_signal_metrics_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_signal_metrics_latest.csv",
+    "auditoria_signal_summary_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/auditoria_signal_summary_latest.csv",
+    "summary_report_4_1f_latest.txt": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/summary_report_4_1f_latest.txt",
+    "run_manifest_4_1f_latest.json": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/run_manifest_4_1f_latest.json"
+  },
+  "counts": {
+    "n_rows_china": 18,
+    "n_rows_sumapaz": 37,
+    "n_signal_rows": 4,
+    "n_summary_rows": 4,
+    "n_plots": 6
+  },
+  "plots": [
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_delta_dias_China_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_delta_dias_Sumapaz_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_compare_China_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_compare_China_humedad_ndmi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_compare_Sumapaz_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/signal_compare_Sumapaz_humedad_ndmi_latest.png"
+  ],
+  "notes": [
+    "Este bloque audita si el problema restante es temporal, de señal o ambos.",
+    "La comparación invertida ayuda a detectar relaciones conceptualmente opuestas.",
+    "No se recomienda rehacer 4.1b hasta entender los hallazgos de este bloque."
+  ]
+}

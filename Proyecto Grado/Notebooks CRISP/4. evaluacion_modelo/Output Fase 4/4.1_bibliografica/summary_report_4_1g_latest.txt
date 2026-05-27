@@ -1,0 +1,47 @@
+============================================================
+REPORTE 4.1g — AUDITORÍA SEMÁNTICA DE DIRECCIÓN DE VARIABLES
+============================================================
+
+Fecha de ejecución: 2026-03-26 01:19:57
+
+Objetivo:
+Evaluar si la referencia debe reinterpretarse o transformarse antes de compararse
+con la señal satelital, debido a que las correlaciones previas salieron negativas.
+
+Mejor transformación por región y variable:
+ region     variable transformacion_ref      ref_col_base           pred_col  n_validos        R2      RMSE       MAE  Spearman  Pearson
+  China Humedad/NDMI            neg_ref   sm_ref_correcta   sm_pred_correcta         18 -5.259111  0.881493  0.831013  0.425757 0.779872
+  China         NDVI      max_minus_ref ndvi_ref_correcta ndvi_pred_correcta         18 -0.590130  0.916173  0.761217  0.486580 0.831837
+Sumapaz Humedad/NDMI rank_ref_invertido   sm_ref_correcta   sm_pred_correcta         37 -3.218161 21.752588 19.030603  0.591628 0.608887
+Sumapaz         NDVI rank_ref_invertido ndvi_ref_correcta ndvi_pred_correcta         37 -3.321871 22.018374 19.359934  0.636927 0.617743
+
+Resumen ejecutivo:
+ region     variable                                                                      hallazgo_principal
+  China Humedad/NDMI            mejor_transformacion=neg_ref|relacion_lineal_mejora|relacion_monotona_mejora
+  China         NDVI      mejor_transformacion=max_minus_ref|relacion_lineal_mejora|relacion_monotona_mejora
+Sumapaz Humedad/NDMI mejor_transformacion=rank_ref_invertido|relacion_lineal_mejora|relacion_monotona_mejora
+Sumapaz         NDVI mejor_transformacion=rank_ref_invertido|relacion_lineal_mejora|relacion_monotona_mejora
+
+Interpretación:
+- Si la mejor transformación no es 'original', existe evidencia de que la
+  referencia podría estar en dirección conceptual distinta.
+- Si incluso la mejor transformación sigue con Pearson/Spearman negativos,
+  el problema probablemente no es solo semántico, sino estructural en el matching
+  o en la comparabilidad entre referencia y satélite.
+- Si una transformación invertida mejora fuerte la correlación, podría usarse
+  como hipótesis metodológica para reconstruir 4.1.
+
+Archivos generados:
+- auditoria_semantica_metricas_latest.csv
+- auditoria_semantica_best_transform_latest.csv
+- signal_semantic_compare_China_NDVI_latest.png
+- signal_semantic_compare_China_Humedad_NDMI_latest.png
+- signal_semantic_compare_Sumapaz_NDVI_latest.png
+- signal_semantic_compare_Sumapaz_Humedad_NDMI_latest.png
+- summary_report_4_1g_latest.txt
+- run_manifest_4_1g_latest.json
+
+Siguiente decisión sugerida:
+- Si una transformación gana claramente y tiene sentido físico, usar esa lógica
+  para un 4.1h correctivo.
+- Si no mejora de forma clara, no rehacer 4.1b todavía.

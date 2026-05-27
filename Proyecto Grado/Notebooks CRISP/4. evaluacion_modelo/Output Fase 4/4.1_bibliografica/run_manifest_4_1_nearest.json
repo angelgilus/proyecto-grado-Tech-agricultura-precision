@@ -1,0 +1,27 @@
+{
+  "block": "4.1_bibliografica",
+  "mode_used": "nearest",
+  "local_output_dir": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica",
+  "drive_output_dir": "/content/drive/My Drive/Proyecto Grado/Notebooks CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica",
+  "inputs_expected": [
+    "comparacion_China_(nearest|latest).csv",
+    "metrics_China_(nearest|latest).csv",
+    "comparacion_Sumapaz_(nearest|latest).csv",
+    "metrics_Sumapaz_(nearest|latest).csv"
+  ],
+  "outputs_generated": [
+    "panel_China_nearest.png",
+    "panel_Sumapaz_nearest.png",
+    "timeline_NDVI_China_nearest.png",
+    "timeline_SM_China_nearest.png",
+    "timeline_NDVI_Sumapaz_nearest.png",
+    "timeline_SM_Sumapaz_nearest.png",
+    "r2_comparado_nearest.png",
+    "r2_comparado_table_nearest.csv",
+    "metrics_resume_nearest.csv",
+    "summary_report_bibliografica_nearest.txt"
+  ],
+  "metrics_resume_rows": 12,
+  "r2_table_rows": 4,
+  "summary_length_chars": 859
+}

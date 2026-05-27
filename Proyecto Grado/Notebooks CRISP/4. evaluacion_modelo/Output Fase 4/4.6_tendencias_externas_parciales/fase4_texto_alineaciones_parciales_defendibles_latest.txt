@@ -1,0 +1,13 @@
+Resumen de alineaciones parciales detectadas en Fase 4
+======================================================================
+
+Se identificó una alineación parcial moderada en China - NDMI/Humedad mediante ventana_movil (ventana 2-7), con Spearman=0.539 y n=6. Este resultado sugiere coincidencia local de tendencia, pero no constituye validación externa concluyente.
+
+Se identificó una alineación parcial moderada en China - NDMI/Humedad mediante ventana_movil (ventana 6-11), con Spearman=0.531 y n=6. Este resultado sugiere coincidencia local de tendencia, pero no constituye validación externa concluyente.
+
+Se identificó una alineación parcial moderada en China - NDMI/Humedad mediante concordancia_direccion_cambio (porcentaje de veces que modelo y referencia suben o bajan juntos), con Spearman=0.500 y n=4. Este resultado sugiere coincidencia local de tendencia, pero no constituye validación externa concluyente.
+
+Se identificó una alineación parcial moderada en Sumapaz - NDVI mediante concordancia_direccion_cambio (porcentaje de veces que modelo y referencia suben o bajan juntos), con Spearman=0.429 y n=7. Este resultado sugiere coincidencia local de tendencia, pero no constituye validación externa concluyente.
+
+Se identificó una alineación parcial moderada en China - NDVI mediante ventana_movil (ventana 0-5), con Spearman=0.417 y n=6. Este resultado sugiere coincidencia local de tendencia, pero no constituye validación externa concluyente.
+

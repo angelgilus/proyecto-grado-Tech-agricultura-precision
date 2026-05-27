@@ -1,0 +1,6 @@
+
+
+VALIDACIÓN BIBLIOGRÁFICA (nearest-date & escalas normalizadas)
+China: ref=28 escenas, match=18; Sumapaz: ref=18 escenas, match=37.
+China — NDVI (ref vs mean_ndvi) R²≈-4.454; Humedad (ref vs NDMI) R²≈-2.611.
+Sumapaz — NDVI (ref vs mean_ndvi) R²≈-8.490; Humedad (ref vs NDMI) R²≈-1.661.

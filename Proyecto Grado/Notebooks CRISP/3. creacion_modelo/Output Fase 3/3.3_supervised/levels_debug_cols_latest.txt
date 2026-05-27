@@ -1,0 +1,15 @@
+COLUMNS:
+location
+date
+mean_ndvi
+mean_ndmi
+signal_salud
+signal_agua
+umap_x
+umap_y
+cluster
+cluster_name
+salud_level
+estres_level
+signal_nutricion_resid
+nutricion_resid_level

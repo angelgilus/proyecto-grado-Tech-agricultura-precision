@@ -1,0 +1,5 @@
+file,path,exists,size_bytes,n_rows,missing_cols,total_NaN,bad_dates
+dataset_enriched_latest.csv (F2),/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv,True,286923.0,,,,
+signals_latest.csv (F2),/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/signals_latest.csv,True,34514.0,,,,
+classprops_latest.csv (F2),/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.6_categoricos/classprops_latest.csv,True,243464.0,,,,
+dataset_enriched_latest.csv (F2) – schema,/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv,,,374.0,,0.0,0.0

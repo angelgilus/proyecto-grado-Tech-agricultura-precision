@@ -1,0 +1,17 @@
+FASE 4 - Interpretación de correlaciones con dirección agronómica esperada
+================================================================================
+
+En el análisis 'Interna - NDVI vs señal de salud', se comparó la variable mean_ndvi contra signal_salud. La relación esperada fue de tipo directa. La correlación de Spearman original fue 0.998, mientras que la correlación interpretada según la dirección esperada fue 0.998. Con 374 observaciones, esta relación se clasifica como alta y se considera coherente con la dirección esperada.
+
+En el análisis 'Interna - NDMI vs señal de agua', se comparó la variable mean_ndmi contra signal_agua. La relación esperada fue de tipo directa. La correlación de Spearman original fue 0.989, mientras que la correlación interpretada según la dirección esperada fue 0.989. Con 374 observaciones, esta relación se clasifica como alta y se considera coherente con la dirección esperada.
+
+En el análisis 'Interna - señal salud vs señal agua', se comparó la variable signal_salud contra signal_agua. La relación esperada fue de tipo directa. La correlación de Spearman original fue 0.794, mientras que la correlación interpretada según la dirección esperada fue 0.794. Con 374 observaciones, esta relación se clasifica como alta y se considera coherente con la dirección esperada.
+
+En el análisis 'China - NDVI modelo vs NDVI referencia', se comparó la variable mean_ndvi contra ndvi_ref_scaled. La relación esperada fue de tipo directa. La correlación de Spearman original fue -0.487, mientras que la correlación interpretada según la dirección esperada fue -0.487. Con 18 observaciones, esta relación se clasifica como moderada y se considera no coherente con la dirección esperada.
+
+En el análisis 'China - NDMI modelo vs humedad referencia', se comparó la variable mean_ndmi contra sm_ref_scaled. La relación esperada fue de tipo directa. La correlación de Spearman original fue -0.426, mientras que la correlación interpretada según la dirección esperada fue -0.426. Con 18 observaciones, esta relación se clasifica como moderada y se considera no coherente con la dirección esperada.
+
+En el análisis 'Sumapaz - NDVI modelo vs NDVI referencia', se comparó la variable mean_ndvi contra ndvi_ref_scaled. La relación esperada fue de tipo directa. La correlación de Spearman original fue -0.637, mientras que la correlación interpretada según la dirección esperada fue -0.637. Con 37 observaciones, esta relación se clasifica como moderada y se considera no coherente con la dirección esperada.
+
+En el análisis 'Sumapaz - NDMI modelo vs humedad referencia', se comparó la variable mean_ndmi contra sm_ref_scaled. La relación esperada fue de tipo directa. La correlación de Spearman original fue -0.592, mientras que la correlación interpretada según la dirección esperada fue -0.592. Con 37 observaciones, esta relación se clasifica como moderada y se considera no coherente con la dirección esperada.
+

@@ -1,0 +1,39 @@
+{
+  "block": "4.1d_diagnostico_metricas_propias",
+  "timestamp": "2026-03-26T01:09:01.518983",
+  "mode": "nearest",
+  "inputs": {
+    "metrics_resume": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_nearest.csv",
+    "comparacion_China": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_nearest.csv",
+    "comparacion_Sumapaz": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_nearest.csv",
+    "metrics_China": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_China_nearest.csv",
+    "metrics_Sumapaz": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_Sumapaz_nearest.csv"
+  },
+  "outputs": {
+    "diagnostico_pairs_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/diagnostico_pairs_latest.csv",
+    "diagnostico_metricas_recalculadas_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/diagnostico_metricas_recalculadas_latest.csv",
+    "diagnostico_resumen_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/diagnostico_resumen_latest.csv",
+    "diagnostico_report_4_1_latest.txt": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/diagnostico_report_4_1_latest.txt",
+    "run_manifest_4_1d_latest.json": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/run_manifest_4_1d_latest.json"
+  },
+  "counts": {
+    "n_pairs_detectados": 54,
+    "n_pairs_recalculados": 4,
+    "n_plots": 8
+  },
+  "plots": [
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/scatter_China_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_diff_China_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/scatter_China_humedad_ndmi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_diff_China_humedad_ndmi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/scatter_Sumapaz_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_diff_Sumapaz_ndvi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/scatter_Sumapaz_humedad_ndmi_latest.png",
+    "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/hist_diff_Sumapaz_humedad_ndmi_latest.png"
+  ],
+  "notes": [
+    "Este bloque audita 4.1 sin reemplazarlo.",
+    "Las columnas comparables se infieren por heurística a partir de nombres.",
+    "Si el R2 persiste extremadamente negativo, se recomienda corregir la construcción de metrics_resume."
+  ]
+}

@@ -1,0 +1,40 @@
+============================================================
+REPORTE 4.1d — DIAGNÓSTICO DE MÉTRICAS PROPIAS
+============================================================
+
+Fecha de ejecución: 2026-03-26 01:09:01
+Modo auditado: nearest
+
+Archivos auditados:
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_China_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_Sumapaz_nearest.csv
+
+Hallazgo principal:
+El objetivo de este bloque fue verificar si las métricas persistidas en 4.1,
+especialmente R2, son coherentes con los datos de comparación guardados.
+
+Resumen por región:
+ region                hallazgo_principal                                                                                                                                              detalle
+  China r2_resume_extremadamente_negativo r2_extremadamente_negativo|diferencia_absoluta_alta|escalas_muy_distintas; r2_extremadamente_negativo|diferencia_absoluta_alta|escalas_muy_distintas
+Sumapaz r2_resume_extremadamente_negativo r2_extremadamente_negativo|diferencia_absoluta_alta|escalas_muy_distintas; r2_extremadamente_negativo|diferencia_absoluta_alta|escalas_muy_distintas
+
+Cantidad de pares candidatos detectados:
+54
+
+Cantidad de pares efectivamente recalculados:
+4
+
+Interpretación orientativa:
+- Si R2 aparece muy negativo (< -1), normalmente hay desalineación, escalas
+  incompatibles, emparejamiento incorrecto o comparación metodológicamente inválida.
+- Si RMSE/MAE son altos frente al rango real de la variable, hay problema de escala.
+- Si Spearman o Pearson salen bajos o negativos, la relación entre series es débil
+  o está invertida.
+
+Siguiente decisión sugerida:
+- Si el diagnóstico confirma problemas fuertes, NO usar todavía metrics_resume
+  como base metodológica para 4.2.
+- Primero corregir 4.1 o regenerar metrics_resume con pares válidos.

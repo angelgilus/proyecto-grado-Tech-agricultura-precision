@@ -1,0 +1,46 @@
+============================================================
+REPORTE 4.1f — AUDITORÍA DE ALINEACIÓN TEMPORAL Y SEÑAL
+============================================================
+
+Fecha de ejecución: 2026-03-26 01:15:59
+
+Objetivo:
+Entender si el problema restante en las métricas corregidas proviene del
+desfase temporal, repeticiones de emparejamiento o inversión de señal.
+
+Resumen temporal por región:
+ region  n_filas  n_fechas_ref_unicas  n_fechas_sat_unicas  n_zips_unicos  delta_dias_mean  delta_dias_median  delta_dias_abs_mean  delta_dias_abs_max  n_matches_repetidos  pct_matches_repetidos
+  China       18                    7                    3              7        -3.222222               -4.0             4.666667                 6.0                   14              77.777778
+Sumapaz       37                    8                    8              8         0.000000                0.0             0.000000                 0.0                   37             100.000000
+
+Resumen ejecutivo de señal:
+ region     variable                                                                                                  hallazgo_principal
+  China         NDVI correlacion_lineal_negativa|relacion_monotona_negativa|invertir_referencia_mejora_spearman|muchos_matches_repetidos
+  China Humedad/NDMI correlacion_lineal_negativa|relacion_monotona_negativa|invertir_referencia_mejora_spearman|muchos_matches_repetidos
+Sumapaz         NDVI correlacion_lineal_negativa|relacion_monotona_negativa|invertir_referencia_mejora_spearman|muchos_matches_repetidos
+Sumapaz Humedad/NDMI correlacion_lineal_negativa|relacion_monotona_negativa|invertir_referencia_mejora_spearman|muchos_matches_repetidos
+
+Interpretación:
+- Si Pearson/Spearman normales salen negativos, la relación entre referencia y predicción es inversa o débil.
+- Si la versión invertida mejora mucho, puede existir inversión conceptual de señal.
+- Si el delta de días es alto, el nearest puede estar emparejando observaciones temporalmente pobres.
+- Si hay muchas referencias repetidas, el emparejamiento podría estar sesgando resultados.
+
+Archivos generados:
+- auditoria_temporal_China_latest.csv
+- auditoria_temporal_Sumapaz_latest.csv
+- auditoria_signal_metrics_latest.csv
+- auditoria_signal_summary_latest.csv
+- hist_delta_dias_China_latest.png
+- hist_delta_dias_Sumapaz_latest.png
+- signal_compare_China_NDVI_latest.png
+- signal_compare_China_Humedad_NDMI_latest.png
+- signal_compare_Sumapaz_NDVI_latest.png
+- signal_compare_Sumapaz_Humedad_NDMI_latest.png
+- summary_report_4_1f_latest.txt
+- run_manifest_4_1f_latest.json
+
+Siguiente decisión sugerida:
+- Si el problema dominante es temporal, ajustar lógica de matching.
+- Si el problema dominante es de signo, replantear interpretación de referencia vs satélite.
+- Si ambos aparecen, no rehacer 4.1b todavía hasta corregir 4.1.

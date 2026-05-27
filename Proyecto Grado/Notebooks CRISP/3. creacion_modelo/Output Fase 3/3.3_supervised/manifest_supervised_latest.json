@@ -1,0 +1,13 @@
+{
+  "model_path": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/nn_multitask_latest.keras",
+  "best_model_path": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/nn_multitask_best.keras",
+  "scaler_path": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/scaler_latest.pkl",
+  "features_schema": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/features_schema_latest.json",
+  "metrics_test": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/metrics_test_latest.csv",
+  "preds_test": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/predictions_test_latest.csv",
+  "cm_images": {
+    "salud": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/cm_salud_latest.png",
+    "estres": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/cm_estres_latest.png",
+    "nutri": "/content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.3_supervised/cm_nutri_latest.png"
+  }
+}

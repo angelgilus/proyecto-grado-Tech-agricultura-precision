@@ -1,0 +1,51 @@
+{
+  "block": "4.1e_correccion_metricas_bibliograficas",
+  "timestamp": "2026-03-26T01:09:20.255800",
+  "mode_base": "nearest",
+  "inputs": {
+    "comparacion_China": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_nearest.csv",
+    "comparacion_Sumapaz": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_nearest.csv",
+    "metrics_resume_original": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_nearest.csv"
+  },
+  "pairs_used": {
+    "China_NDVI": [
+      "ndvi_ref_scaled",
+      "mean_ndvi"
+    ],
+    "China_Humedad_NDMI": [
+      "sm_ref_scaled",
+      "mean_ndmi"
+    ],
+    "Sumapaz_NDVI": [
+      "ndvi_ref_scaled",
+      "mean_ndvi"
+    ],
+    "Sumapaz_Humedad_NDMI": [
+      "sm_ref_scaled",
+      "mean_ndmi"
+    ]
+  },
+  "outputs": {
+    "comparacion_China_corregida_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_corregida_latest.csv",
+    "comparacion_Sumapaz_corregida_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_corregida_latest.csv",
+    "metrics_China_corregido_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_China_corregido_latest.csv",
+    "metrics_Sumapaz_corregido_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_Sumapaz_corregido_latest.csv",
+    "metrics_resume_corregido_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_corregido_latest.csv",
+    "comparacion_metricas_original_vs_corregido_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_metricas_original_vs_corregido_latest.csv",
+    "summary_report_bibliografica_corregido_latest.txt": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/summary_report_bibliografica_corregido_latest.txt",
+    "run_manifest_4_1e_latest.json": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/run_manifest_4_1e_latest.json"
+  },
+  "counts": {
+    "n_china_ndvi": 18,
+    "n_china_sm": 18,
+    "n_sumapaz_ndvi": 37,
+    "n_sumapaz_sm": 37,
+    "n_rows_metrics_resume_corregido": 16,
+    "n_plots": 4
+  },
+  "notes": [
+    "Este bloque corrige 4.1 sin borrar la versión original.",
+    "La salida oficial para rehacer 4.1b es metrics_resume_corregido_latest.csv.",
+    "Si las métricas corregidas todavía salen débiles, el problema ya no sería escala sino calidad real del emparejamiento."
+  ]
+}

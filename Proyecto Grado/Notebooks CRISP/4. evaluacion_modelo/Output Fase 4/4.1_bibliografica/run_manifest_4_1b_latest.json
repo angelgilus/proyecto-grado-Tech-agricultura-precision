@@ -1,0 +1,46 @@
+{
+  "block": "4.1b_validacion_bibliografica_contra_estudios",
+  "timestamp": "2026-03-26T01:08:43.765411",
+  "pdf_engine": "pdfplumber",
+  "paths": {
+    "LOCAL_PROJECT_ROOT": "/content/Proyecto_Grado",
+    "DRIVE_PROJECT_ROOT": "/content/drive/My Drive/Proyecto Grado",
+    "REAL_PAPERS_DIR": "/content/drive/My Drive/Proyecto Grado/POI Investigaciones/Publicaciones Investigacion ",
+    "LOCAL_PAPERS_IN": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/papers_in",
+    "DRIVE_PAPERS_IN": "/content/drive/My Drive/Proyecto Grado/Notebooks CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/papers_in",
+    "LOCAL_OUT_4_1": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica",
+    "DRIVE_OUT_4_1": "/content/drive/My Drive/Proyecto Grado/Notebooks CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica",
+    "metrics_resume_path": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_nearest.csv"
+  },
+  "inputs": {
+    "pdfs_detected_real_source": [
+      "CHINA - The Retrieval of Ground NDVI (Normalized Difference.pdf",
+      "SUMAPAZ - El cambio de las especies del páramo de Sumapaz usando imágenes satelitales.pdf"
+    ],
+    "pdfs_copied_local": [
+      "CHINA - The Retrieval of Ground NDVI (Normalized Difference.pdf",
+      "SUMAPAZ - El cambio de las especies del páramo de Sumapaz usando imágenes satelitales.pdf"
+    ]
+  },
+  "outputs": {
+    "metricas_publicadas_estudios_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metricas_publicadas_estudios_latest.csv",
+    "comparacion_estudios_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_estudios_latest.csv",
+    "brecha_metricas_latest.csv": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/brecha_metricas_latest.csv",
+    "brecha_barplot_latest.png": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/brecha_barplot_latest.png",
+    "brecha_heatmap_latest.png": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/brecha_heatmap_latest.png",
+    "summary_report_brecha_latest.txt": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/summary_report_brecha_latest.txt",
+    "run_manifest_4_1b_latest.json": "/content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/run_manifest_4_1b_latest.json"
+  },
+  "counts": {
+    "n_pdfs": 2,
+    "n_metrics_ours": 12,
+    "n_metrics_papers": 1,
+    "n_comparisons": 12
+  },
+  "notes": [
+    "El bloque instala automáticamente dependencias para lectura de PDF si faltan.",
+    "Los papers se copian primero desde la carpeta oficial del proyecto hacia papers_in.",
+    "Luego el procesamiento trabaja solo sobre papers_in para mantener trazabilidad.",
+    "Si no se extraen métricas, posiblemente el texto del PDF no es seleccionable o requiere extracción reforzada."
+  ]
+}

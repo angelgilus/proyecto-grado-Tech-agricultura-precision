@@ -1,0 +1,10 @@
+{
+  "n_rows": 748,
+  "n_pairs": 374,
+  "metrics": [
+    "NDMI",
+    "NDVI"
+  ],
+  "csv_path": "/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.4_estadistica/estadistica_indices_latest.csv",
+  "parquet_path": "/content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.4_estadistica/estadistica_indices_latest.parquet"
+}

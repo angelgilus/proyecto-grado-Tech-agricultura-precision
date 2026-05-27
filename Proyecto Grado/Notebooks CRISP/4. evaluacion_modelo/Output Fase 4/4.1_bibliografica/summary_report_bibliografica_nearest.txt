@@ -1,0 +1,18 @@
+FASE 4.1 — VALIDACIÓN BIBLIOGRÁFICA (China + Sumapaz)
+Resumen consolidado desde CSVs de comparación y métricas del pipeline.
+
+### China (mode=nearest)
+NDVI: n=18 | R²=-4.454 | RMSE=1.697 | MAE=1.504
+Humedad/NDMI: n=18 | R²=-2.611 | RMSE=0.670 | MAE=0.622
+Interpretación rápida:
+- R² cercano a 1: el modelo se alinea bien con la referencia.
+- R² negativo: hay desalineación fuerte (escala, ruido temporal o diferencia regional).
+- RMSE/MAE bajos: error promedio menor en la escala comparada.
+
+### Sumapaz (mode=nearest)
+NDVI: n=37 | R²=-8.490 | RMSE=0.880 | MAE=0.783
+Humedad/NDMI: n=37 | R²=-1.661 | RMSE=0.531 | MAE=0.423
+Interpretación rápida:
+- R² cercano a 1: el modelo se alinea bien con la referencia.
+- R² negativo: hay desalineación fuerte (escala, ruido temporal o diferencia regional).
+- RMSE/MAE bajos: error promedio menor en la escala comparada.

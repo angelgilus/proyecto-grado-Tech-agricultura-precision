@@ -1,0 +1,35 @@
+=== 3.0 SETUP – Inicio ===
+Timestamp: 2025-10-15T23:53:51
+RUN_ID: latest
+Local OUT: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3
+Drive OUT: /content/drive/My Drive/Proyecto Grado/Notebooks CRISP/3. creacion_modelo/Output Fase 3
+[CHECK] dataset_enriched_latest.csv (F2): MISSING -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+[CHECK] signals_latest.csv (F2): MISSING -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/signals_latest.csv
+[CHECK] classprops_latest.csv (F2): MISSING -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.6_categoricos/classprops_latest.csv
+[SAVE] check_inputs_latest.csv -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/check_inputs_latest.csv
+[SAVE] touch -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/touch_run_2025-10-15_23-53-51.txt
+=== 3.0 SETUP – Fin ===
+=== 3.0 SETUP – Inicio ===
+Timestamp: 2025-10-15T23:54:30
+RUN_ID: latest
+Local OUT: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3
+Drive OUT: /content/drive/My Drive/Proyecto Grado/Notebooks CRISP/3. creacion_modelo/Output Fase 3
+[CHECK] dataset_enriched_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+[CHECK] signals_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/signals_latest.csv
+[CHECK] classprops_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.6_categoricos/classprops_latest.csv
+[SCHEMA] Filas: 374 | Faltan columnas: ninguna | NaN totales: 0 | bad_dates: 0
+[SAVE] check_inputs_latest.csv -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/check_inputs_latest.csv
+[SAVE] touch -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/touch_run_2025-10-15_23-54-30.txt
+=== 3.0 SETUP – Fin ===
+=== 3.0 SETUP – Inicio ===
+Timestamp: 2025-10-16T00:06:50
+RUN_ID: latest
+Local OUT: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3
+Drive OUT: /content/drive/My Drive/Proyecto Grado/Notebooks CRISP/3. creacion_modelo/Output Fase 3
+[CHECK] dataset_enriched_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+[CHECK] signals_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/signals_latest.csv
+[CHECK] classprops_latest.csv (F2): OK -> /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.6_categoricos/classprops_latest.csv
+[SCHEMA] Filas: 374 | Faltan columnas: ninguna | NaN totales: 0 | bad_dates: 0
+[SAVE] check_inputs_latest.csv -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/check_inputs_latest.csv
+[SAVE] touch -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.0_setup/touch_run_2025-10-16_00-06-50.txt
+=== 3.0 SETUP – Fin ===

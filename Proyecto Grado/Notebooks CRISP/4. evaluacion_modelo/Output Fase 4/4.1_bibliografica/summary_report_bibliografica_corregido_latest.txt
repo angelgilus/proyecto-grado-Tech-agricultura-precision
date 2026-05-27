@@ -1,0 +1,50 @@
+============================================================
+REPORTE 4.1e — CORRECCIÓN DE MÉTRICAS BIBLIOGRÁFICAS
+============================================================
+
+Fecha de ejecución: 2026-03-26 01:09:20
+Modo base detectado: nearest
+
+Objetivo:
+Corregir la construcción de métricas de 4.1 usando pares compatibles en escala.
+
+Pares corregidos usados:
+- NDVI         -> mean_ndvi  vs ndvi_ref_scaled
+- Humedad/NDMI -> mean_ndmi  vs sm_ref_scaled
+
+Archivos base usados:
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_China_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/comparacion_Sumapaz_nearest.csv
+- /content/Proyecto_Grado/Notebooks_CRISP/4. evaluacion_modelo/Output Fase 4/4.1_bibliografica/metrics_resume_nearest.csv
+
+Hallazgo del diagnóstico previo:
+Las métricas originales presentaban R2 extremadamente negativos porque se estaban
+mezclando columnas en escalas incompatibles, por ejemplo columnas raw con columnas scaled.
+
+Resumen de métricas corregidas:
+
+China | NDVI:
+{'R2': -4.453526861231187, 'RMSE': 1.6966792650797011, 'MAE': 1.5040849918002124, 'Spearman': -0.4865795456266001, 'n': 18}
+
+China | Humedad/NDMI:
+{'R2': -3.876531495412757, 'RMSE': 0.7780691945604019, 'MAE': 0.7104740142020078, 'Spearman': -0.42575710242327514, 'n': 18}
+
+Sumapaz | NDVI:
+{'R2': -8.490068698774639, 'RMSE': 0.8796139174845952, 'MAE': 0.7834584579667753, 'Spearman': -0.6369267120740246, 'n': 37}
+
+Sumapaz | Humedad/NDMI:
+{'R2': -3.212154321070668, 'RMSE': 0.6679055994981128, 'MAE': 0.5831605232859779, 'Spearman': -0.5916283026395988, 'n': 37}
+
+Archivos generados:
+- comparacion_China_corregida_latest.csv
+- comparacion_Sumapaz_corregida_latest.csv
+- metrics_China_corregido_latest.csv
+- metrics_Sumapaz_corregido_latest.csv
+- metrics_resume_corregido_latest.csv
+- comparacion_metricas_original_vs_corregido_latest.csv
+- summary_report_bibliografica_corregido_latest.txt
+- run_manifest_4_1e_latest.json
+
+Recomendación:
+A partir de este punto, el bloque 4.1b debe rehacerse usando
+metrics_resume_corregido_latest.csv como archivo puente oficial.

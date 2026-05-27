@@ -1,0 +1,20 @@
+﻿caso,tipo_analisis,detalle,n,spearman,spearman_p,pearson,pearson_p,interpretacion,lag,ventana_inicio,ventana_fin
+China - NDMI/Humedad,ventana_movil,ventana 2-7,6,0.5393598899705937,0.2694125126761958,0.5030358493533842,0.30909159575318773,evalúa tramos parciales donde puede existir tendencia positiva,,2.0,7.0
+China - NDMI/Humedad,ventana_movil,ventana 6-11,6,0.5313689313240573,0.27796339331848685,0.5381733881475861,0.27067565728091597,evalúa tramos parciales donde puede existir tendencia positiva,,6.0,11.0
+China - NDMI/Humedad,concordancia_direccion_cambio,porcentaje de veces que modelo y referencia suben o bajan juntos,4,0.5,,,,"mide coincidencia de tendencia local, no correlación de valores absolutos",,,
+Sumapaz - NDVI,concordancia_direccion_cambio,porcentaje de veces que modelo y referencia suben o bajan juntos,7,0.42857142857142855,,,,"mide coincidencia de tendencia local, no correlación de valores absolutos",,,
+China - NDVI,ventana_movil,ventana 0-5,6,0.4173650061841515,0.4103036364236828,0.3819059223381567,0.4549920132806559,evalúa tramos parciales donde puede existir tendencia positiva,,0.0,5.0
+China - NDMI/Humedad,ventana_movil,ventana 3-8,6,0.3198010745334156,0.5366518522385173,0.5143062068858392,0.296560481928222,evalúa tramos parciales donde puede existir tendencia positiva,,3.0,8.0
+China - NDVI,concordancia_direccion_cambio,porcentaje de veces que modelo y referencia suben o bajan juntos,4,0.25,,,,"mide coincidencia de tendencia local, no correlación de valores absolutos",,,
+China - NDVI,lag_temporal,modelo desplazado -3 contra referencia,15,0.21476838979377888,0.44208973647048333,0.2137793230811329,0.4442451307998842,evalúa posible desfase temporal entre referencia y modelo,-3.0,,
+China - NDMI/Humedad,ventana_movil,ventana 5-10,6,0.21320071635561044,0.6850443962928482,0.2941998675276205,0.571432221953627,evalúa tramos parciales donde puede existir tendencia positiva,,5.0,10.0
+Sumapaz - NDVI,ventana_movil,ventana 18-28,11,0.17878330548357893,0.598909221279121,0.017953145472183185,0.9582170309513455,evalúa tramos parciales donde puede existir tendencia positiva,,18.0,28.0
+Sumapaz - NDVI,ventana_movil,ventana 17-27,11,0.17878330548357893,0.598909221279121,0.4178494930039389,0.20096527283429666,evalúa tramos parciales donde puede existir tendencia positiva,,17.0,27.0
+Sumapaz - NDMI/Humedad,concordancia_direccion_cambio,porcentaje de veces que modelo y referencia suben o bajan juntos,7,0.14285714285714285,,,,"mide coincidencia de tendencia local, no correlación de valores absolutos",,,
+China - NDMI/Humedad,ventana_movil,ventana 0-5,6,0.1391216687280505,0.7926638356375505,-0.034909762664597555,0.9476566281191282,evalúa tramos parciales donde puede existir tendencia positiva,,0.0,5.0
+Sumapaz - NDVI,ventana_movil,ventana 16-26,11,0.1158429279996374,0.7344736798831955,0.4301276932086996,0.18667828846178267,evalúa tramos parciales donde puede existir tendencia positiva,,16.0,26.0
+Sumapaz - NDVI,ventana_movil,ventana 15-25,11,0.10576962991271241,0.7569333320618541,0.4742951488383125,0.14049733950282786,evalúa tramos parciales donde puede existir tendencia positiva,,15.0,25.0
+China - NDVI,lag_temporal,modelo desplazado +3 contra referencia,15,0.08433178680051708,0.7650830161615529,-0.14348461775806204,0.6099420947062084,evalúa posible desfase temporal entre referencia y modelo,3.0,,
+China - NDVI,lag_temporal,modelo desplazado -2 contra referencia,16,0.07104859317187057,0.7937293681909439,-0.006316491677817605,0.9814776259842584,evalúa posible desfase temporal entre referencia y modelo,-2.0,,
+China - NDMI/Humedad,lag_temporal,modelo desplazado -3 contra referencia,15,0.07096694619272692,0.8015628181770277,-0.17666834692388522,0.5287868475192014,evalúa posible desfase temporal entre referencia y modelo,-3.0,,
+Sumapaz - NDVI,ventana_movil,ventana 19-29,11,0.03440686318251847,0.9200041556310449,-0.061537601416519774,0.8573587601104963,evalúa tramos parciales donde puede existir tendencia positiva,,19.0,29.0

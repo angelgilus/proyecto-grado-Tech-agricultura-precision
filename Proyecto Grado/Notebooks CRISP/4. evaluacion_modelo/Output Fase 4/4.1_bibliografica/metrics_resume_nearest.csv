@@ -1,0 +1,13 @@
+region,variable,metrica,valor_nuestro,mode,source_file,comparacion,n,rmse_raw,mae_raw
+China,NDVI,R2,-4.453526861231187,nearest,metrics_China_nearest.csv,NDVI_ref_vs_mean_ndvi,18.0,1.6966792650797011,1.5040849918002124
+China,NDVI,RMSE,1.6966792650797011,nearest,metrics_China_nearest.csv,NDVI_ref_vs_mean_ndvi,18.0,1.6966792650797011,1.5040849918002124
+China,NDVI,MAE,1.5040849918002124,nearest,metrics_China_nearest.csv,NDVI_ref_vs_mean_ndvi,18.0,1.6966792650797011,1.5040849918002124
+China,Humedad/NDMI,R2,-2.611455150732256,nearest,metrics_China_nearest.csv,SM_ref_vs_mean_ndmi,18.0,0.6695820724018663,0.6216442330394675
+China,Humedad/NDMI,RMSE,0.6695820724018663,nearest,metrics_China_nearest.csv,SM_ref_vs_mean_ndmi,18.0,0.6695820724018663,0.6216442330394675
+China,Humedad/NDMI,MAE,0.6216442330394675,nearest,metrics_China_nearest.csv,SM_ref_vs_mean_ndmi,18.0,0.6695820724018663,0.6216442330394675
+Sumapaz,NDVI,R2,-8.490068698774637,nearest,metrics_Sumapaz_nearest.csv,NDVI_ref_vs_mean_ndvi,37.0,0.879613917484595,0.7834584579667753
+Sumapaz,NDVI,RMSE,0.879613917484595,nearest,metrics_Sumapaz_nearest.csv,NDVI_ref_vs_mean_ndvi,37.0,0.879613917484595,0.7834584579667753
+Sumapaz,NDVI,MAE,0.7834584579667753,nearest,metrics_Sumapaz_nearest.csv,NDVI_ref_vs_mean_ndvi,37.0,0.879613917484595,0.7834584579667753
+Sumapaz,Humedad/NDMI,R2,-1.6613747726837935,nearest,metrics_Sumapaz_nearest.csv,SM_ref_vs_mean_ndmi,37.0,0.5309039607344473,0.423108783702927
+Sumapaz,Humedad/NDMI,RMSE,0.5309039607344473,nearest,metrics_Sumapaz_nearest.csv,SM_ref_vs_mean_ndmi,37.0,0.5309039607344473,0.423108783702927
+Sumapaz,Humedad/NDMI,MAE,0.423108783702927,nearest,metrics_Sumapaz_nearest.csv,SM_ref_vs_mean_ndmi,37.0,0.5309039607344473,0.423108783702927

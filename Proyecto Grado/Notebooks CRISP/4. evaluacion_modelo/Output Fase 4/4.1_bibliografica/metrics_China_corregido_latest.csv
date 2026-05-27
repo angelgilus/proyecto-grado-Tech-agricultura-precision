@@ -1,0 +1,9 @@
+﻿region,variable,metrica,valor_nuestro,mode,source_file,comparacion,n
+China,NDVI,R2,-4.453526861231187,nearest,comparacion_China_corregida_latest.csv,NDVI_ref_scaled_vs_mean_ndvi,18
+China,NDVI,RMSE,1.6966792650797011,nearest,comparacion_China_corregida_latest.csv,NDVI_ref_scaled_vs_mean_ndvi,18
+China,NDVI,MAE,1.5040849918002124,nearest,comparacion_China_corregida_latest.csv,NDVI_ref_scaled_vs_mean_ndvi,18
+China,NDVI,Spearman,-0.4865795456266001,nearest,comparacion_China_corregida_latest.csv,NDVI_ref_scaled_vs_mean_ndvi,18
+China,Humedad/NDMI,R2,-3.876531495412757,nearest,comparacion_China_corregida_latest.csv,SM_ref_scaled_vs_mean_ndmi,18
+China,Humedad/NDMI,RMSE,0.7780691945604019,nearest,comparacion_China_corregida_latest.csv,SM_ref_scaled_vs_mean_ndmi,18
+China,Humedad/NDMI,MAE,0.7104740142020078,nearest,comparacion_China_corregida_latest.csv,SM_ref_scaled_vs_mean_ndmi,18
+China,Humedad/NDMI,Spearman,-0.42575710242327514,nearest,comparacion_China_corregida_latest.csv,SM_ref_scaled_vs_mean_ndmi,18

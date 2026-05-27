@@ -1,0 +1,37 @@
+{
+  "run_id": "latest",
+  "generated_at": "2025-10-16 02:05:17",
+  "counts": {
+    "from_3_5": 5,
+    "from_3_4": 6,
+    "from_3_3": 11
+  },
+  "input_columns": [
+    "mean_ndvi",
+    "mean_ndmi",
+    "NDVI_Agua/Sombra",
+    "NDVI_Suelo desnudo",
+    "NDVI_Veg. estresada",
+    "NDVI_Veg. sana",
+    "NDMI_Alto estrés",
+    "NDMI_Moderado",
+    "NDMI_Bajo/OK"
+  ],
+  "label_maps": {
+    "Salud_Level": {
+      "Baja": 0,
+      "Media": 1,
+      "Alta": 2
+    },
+    "Estres_Level": {
+      "Alto": 0,
+      "Medio": 1,
+      "Bajo": 2
+    },
+    "NutriResid_Level": {
+      "Baja": 0,
+      "Media": 1,
+      "Alta": 2
+    }
+  }
+}

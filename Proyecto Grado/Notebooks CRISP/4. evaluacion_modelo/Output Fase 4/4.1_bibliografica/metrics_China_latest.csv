@@ -1,0 +1,5 @@
+comparacion,n,r2,rmse,mae,mbe,mape
+NDVI_vs_mean_ndvi,0.0,,,,,
+SM_vs_mean_ndmi,0.0,,,,,
+NDVI_vs_signal_salud,0.0,,,,,
+SM_vs_signal_agua,0.0,,,,,

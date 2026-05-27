@@ -1,0 +1,168 @@
+=== 3.1 EDA – Inicio ===
+Timestamp: 2025-10-15T23:53:54
+RUN_ID: latest
+❌ No se encontró /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+=== 3.1 EDA – Inicio ===
+Timestamp: 2025-10-15T23:54:34
+RUN_ID: latest
+✅ Dataset cargado: /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+Shape: (374, 20)
+Columnas:
+location, date, mean_ndvi, mean_ndmi, mean_ndvi_norm, mean_ndmi_norm, npixels, NDVI_Agua/Sombra, NDVI_Suelo desnudo, NDVI_Veg. estresada, NDVI_Veg. sana, NDMI_Alto estrés, NDMI_Moderado, NDMI_Bajo/OK, png_ndvi_cat, png_ndmi_cat, npy_ndvi_cat, npy_ndmi_cat, signal_salud, signal_agua
+
+Tipos de datos:
+location                object
+date                    object
+mean_ndvi              float64
+mean_ndmi              float64
+mean_ndvi_norm         float64
+mean_ndmi_norm         float64
+npixels                  int64
+NDVI_Agua/Sombra       float64
+NDVI_Suelo desnudo     float64
+NDVI_Veg. estresada    float64
+NDVI_Veg. sana         float64
+NDMI_Alto estrés       float64
+NDMI_Moderado          float64
+NDMI_Bajo/OK           float64
+png_ndvi_cat            object
+png_ndmi_cat            object
+npy_ndvi_cat            object
+npy_ndmi_cat            object
+signal_salud           float64
+signal_agua            float64
+
+Conteo de NaN por columna:
+location               0
+date                   0
+mean_ndvi              0
+mean_ndmi              0
+mean_ndvi_norm         0
+mean_ndmi_norm         0
+npixels                0
+NDVI_Agua/Sombra       0
+NDVI_Suelo desnudo     0
+NDVI_Veg. estresada    0
+NDVI_Veg. sana         0
+NDMI_Alto estrés       0
+NDMI_Moderado          0
+NDMI_Bajo/OK           0
+png_ndvi_cat           0
+png_ndmi_cat           0
+npy_ndvi_cat           0
+npy_ndmi_cat           0
+signal_salud           0
+signal_agua            0
+
+Variables de interés: ['mean_ndvi', 'mean_ndmi', 'signal_salud', 'signal_agua']
+
+📄 Guardado: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_summary_stats_latest.csv
+Resumen estadístico (console):
+                   min       p05      mean    median       p95       max
+mean_ndvi    -0.026290  0.170442  0.406938  0.414795  0.608944  0.755251
+mean_ndmi    -0.175756 -0.075909  0.043961  0.044486  0.173398  0.256409
+signal_salud  0.004011  0.087878  0.523077  0.532791  0.896414  0.978509
+signal_agua  -0.942499 -0.679368 -0.208683 -0.222143  0.359020  0.626173
+
+📄 Guardado: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_correlations_latest.csv
+Matriz de correlación (console):
+              mean_ndvi  mean_ndmi  signal_salud  signal_agua
+mean_ndvi      1.000000   0.789430      0.980872     0.781425
+mean_ndmi      0.789430   1.000000      0.772877     0.986738
+signal_salud   0.980872   0.772877      1.000000     0.781377
+signal_agua    0.781425   0.986738      0.781377     1.000000
+🖼️ Histograms -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/histograms_latest.png
+🖼️ Correlation heatmap -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/corr_heatmap_latest.png
+
+Filas eliminadas por NaN/inf para PCA: 0
+📄 PCA components -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_components_latest.csv
+📄 PCA explained variance -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_explained_variance_latest.csv
+Varianza explicada: PC1=0.887, PC2=0.105
+🖼️ PCA plot -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_plot_latest.png
+📝 Reporte EDA -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_report.html
+=== 3.1 EDA – Fin ===
+
+Preview de eda_summary_stats:
+
+Preview de eda_correlations:
+
+Preview de pca_explained_variance:
+=== 3.1 EDA – Inicio ===
+Timestamp: 2025-10-16T00:06:50
+RUN_ID: latest
+✅ Dataset cargado: /content/Proyecto_Grado/Notebooks_CRISP/2. Preparacion_datos/Output Fase 2/2.8_enriquecido/dataset_enriched_latest.csv
+Shape: (374, 20)
+Columnas:
+location, date, mean_ndvi, mean_ndmi, mean_ndvi_norm, mean_ndmi_norm, npixels, NDVI_Agua/Sombra, NDVI_Suelo desnudo, NDVI_Veg. estresada, NDVI_Veg. sana, NDMI_Alto estrés, NDMI_Moderado, NDMI_Bajo/OK, png_ndvi_cat, png_ndmi_cat, npy_ndvi_cat, npy_ndmi_cat, signal_salud, signal_agua
+
+Tipos de datos:
+location                object
+date                    object
+mean_ndvi              float64
+mean_ndmi              float64
+mean_ndvi_norm         float64
+mean_ndmi_norm         float64
+npixels                  int64
+NDVI_Agua/Sombra       float64
+NDVI_Suelo desnudo     float64
+NDVI_Veg. estresada    float64
+NDVI_Veg. sana         float64
+NDMI_Alto estrés       float64
+NDMI_Moderado          float64
+NDMI_Bajo/OK           float64
+png_ndvi_cat            object
+png_ndmi_cat            object
+npy_ndvi_cat            object
+npy_ndmi_cat            object
+signal_salud           float64
+signal_agua            float64
+
+Conteo de NaN por columna:
+location               0
+date                   0
+mean_ndvi              0
+mean_ndmi              0
+mean_ndvi_norm         0
+mean_ndmi_norm         0
+npixels                0
+NDVI_Agua/Sombra       0
+NDVI_Suelo desnudo     0
+NDVI_Veg. estresada    0
+NDVI_Veg. sana         0
+NDMI_Alto estrés       0
+NDMI_Moderado          0
+NDMI_Bajo/OK           0
+png_ndvi_cat           0
+png_ndmi_cat           0
+npy_ndvi_cat           0
+npy_ndmi_cat           0
+signal_salud           0
+signal_agua            0
+
+Variables de interés: ['mean_ndvi', 'mean_ndmi', 'signal_salud', 'signal_agua']
+
+📄 Guardado: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_summary_stats_latest.csv
+Resumen estadístico (console):
+                   min       p05      mean    median       p95       max
+mean_ndvi    -0.026290  0.170442  0.406938  0.414795  0.608944  0.755251
+mean_ndmi    -0.175756 -0.075909  0.043961  0.044486  0.173398  0.256409
+signal_salud  0.004011  0.087878  0.523077  0.532791  0.896414  0.978509
+signal_agua  -0.942499 -0.679368 -0.208683 -0.222143  0.359020  0.626173
+
+📄 Guardado: /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_correlations_latest.csv
+Matriz de correlación (console):
+              mean_ndvi  mean_ndmi  signal_salud  signal_agua
+mean_ndvi      1.000000   0.789430      0.980872     0.781425
+mean_ndmi      0.789430   1.000000      0.772877     0.986738
+signal_salud   0.980872   0.772877      1.000000     0.781377
+signal_agua    0.781425   0.986738      0.781377     1.000000
+🖼️ Histograms -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/histograms_latest.png
+🖼️ Correlation heatmap -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/corr_heatmap_latest.png
+
+Filas eliminadas por NaN/inf para PCA: 0
+📄 PCA components -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_components_latest.csv
+📄 PCA explained variance -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_explained_variance_latest.csv
+Varianza explicada: PC1=0.887, PC2=0.105
+🖼️ PCA plot -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/pca_plot_latest.png
+📝 Reporte EDA -> /content/Proyecto_Grado/Notebooks_CRISP/3. creacion_modelo/Output Fase 3/3.1_preparacion/eda_report.html
+=== 3.1 EDA – Fin ===
